@@ -151,8 +151,6 @@ void solutie_var23_sIII_ex4() {
 	int a[100] = {17,2,10,8};
 	int b[100] = { 20,6,15,16 };
 
-	
-
 	for (int i = 0;i < n;i++) {
 		bool vf = true;
 		for (int j = 0;j < n && vf;j++) {

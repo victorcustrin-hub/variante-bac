@@ -52,7 +52,7 @@ void var40_subIII_ex2() {
 //
 
 //
-void mutaLaFinal(int a[], int d,int poz) {
+void mutaLaFinal(int a[], int d, int poz) {
 	int aux = a[poz];
 
 	for (int j = poz;j < d - 1;j++) {
@@ -62,7 +62,7 @@ void mutaLaFinal(int a[], int d,int poz) {
 	a[d - 1] = aux;
 }
 
-void afisare(int v[100],int d) {
+void afisare(int v[100], int d) {
 	for (int i = 0;i < d;i++) {
 		cout << v[i] << " ";
 	}
@@ -83,7 +83,7 @@ void afisare(int v[100],int d) {
 // 6<6 nu
 void nule(int a[100], int d) {
 
-	for (int i =0 ;i < d;i++) {
+	for (int i = 0;i < d;i++) {
 		if (a[i] == 0) {
 			mutaLaFinal(a, d, i);
 			afisare(a, d);

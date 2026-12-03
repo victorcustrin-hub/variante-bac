@@ -145,6 +145,7 @@
     <ClInclude Include="hartie_vectori.h" />
     <ClInclude Include="parcurgere.h" />
     <ClInclude Include="modificare.h" />
+    <ClInclude Include="recapitulare1.h" />
     <ClInclude Include="sortare.h" />
     <ClInclude Include="frecventa.h" />
     <ClInclude Include="cautare_binara.h" />

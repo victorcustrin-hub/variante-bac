@@ -62,5 +62,8 @@
     <ClInclude Include="umplere_matrici.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="recapitulare1.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
