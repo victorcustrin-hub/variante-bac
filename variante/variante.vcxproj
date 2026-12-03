@@ -157,6 +157,11 @@
     <ClInclude Include="transformari_matrici.h" />
     <ClInclude Include="generare_matrici.h" />
     <ClInclude Include="umplere_matrici.h" />
+    <ClInclude Include="pseudocod.h" />
+    <ClInclude Include="hartie.h" />
+    <ClInclude Include="numere.h" />
+    <ClInclude Include="vector.h" />
+    <ClInclude Include="fisier.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

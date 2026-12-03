@@ -62,7 +62,23 @@
     <ClInclude Include="umplere_matrici.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+<<<<<<< HEAD
     <ClInclude Include="recapitulare1.h">
+=======
+    <ClInclude Include="pseudocod.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="hartie.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="numere.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="vector.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="fisier.h">
+>>>>>>> 93bd708cbec17377662938a23e7a9203a3f71bf3
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
