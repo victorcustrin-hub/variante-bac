@@ -477,4 +477,132 @@ void solutie_var68_sII_ex5() {
 
 	var68_sII_ex5(a,m,n);
 }
+//
 
+//
+int suma_fibonacci(int n) {
+	int s = 0;
+	int f[25] = { 0 };
+	f[0] = 0;
+	f[1] = 1;
+
+	for (int i = 2;i < n;i++) {
+		s = s + f[i - 1] + f[i - 2];
+	}
+	
+	return s;
+}
+
+void var74_sII_ex5(int n) {
+	int a[25][25];
+
+	int f0 = 0, f1 = 1, fn;
+
+	for (int i = 0; i < n; i++) {
+		for (int j = 0; j < n; j++) {
+			if (i == 0 && j == 0) {
+				a[i][j] = f1;
+			}
+			else {
+				fn = (f0 + f1) % 10;
+				a[i][j] = fn;
+				f0 = f1;
+				f1 = fn;
+			}
+			cout << a[i][j] << " ";
+		}
+		cout << endl;
+	}
+
+}
+
+void solutie_var74_sII_ex5() {
+	int n = 4;
+
+	var74_sII_ex5(n);
+}
+//
+
+//var20 sII ex5
+void var20_sII_ex5(int n) {
+	int a[25][25];
+
+	for (int i = 1; i <= n; i++) {
+		for (int j = 1; j <= n; j++) {
+			if (i == 1 || i == n || j == 1 || j == n) {
+				a[i][j] = i + j;
+			}
+			else {
+				a[i][j] = a[i - 1][j - 1] + a[i - 1][j] + a[i - 1][j + 1];
+			}
+		}
+	}
+
+	for (int i = 1; i <= n; i++) {
+		for (int j = 1; j <= n; j++) {
+			cout << a[i][j] << " ";
+		}
+		cout << endl;
+	}
+}
+
+void solutie_var20_sII_ex5() {
+	int n = 5;
+	var20_sII_ex5(n);
+}
+//
+
+//var53 sub2 ex3 => se aduna elementele de pe diag secundara daca cele pe diag principala sunt impare
+void var53_subII_ex3(int a[10][10]) {
+	int x = 0;
+	for (int i = 1; i <= 5; i++) {
+		if (a[i][i] % 2 != 0) {
+			x = x + a[i][6 - i];
+		}
+	}
+	cout << x << endl;
+}
+
+void solutie_var53_subII_ex3() {
+	int a[10][10] = {{0,0,0,0,0,0},{0,1,2,3,4,2},{0,6,7,8,9,4},{0,1,2,0,4,3},{0,7,2,1,4,5},{ 0, 1, 2, 3, 4, 5 }};
+	var53_subII_ex3(a);
+}
+//
+
+//
+void var71_subII_ex3(int n, int a[25][25]) {
+	int s1 = 0, s2 = 0;
+
+	for (int i = 0; i < n; i++) {
+		s1 = s1 + a[i][i];
+		s2 = s2 + a[i][n - 1 - i];
+	}
+	cout << "diagonala principala: " << s1 << ", diagonala secundara: " << s2 << endl;
+}
+
+void solutie_var71_subII_ex3() {
+	int n = 3;
+	int a[25][25] = {{ 1, 2, 3 },{ 4, 5, 6 },{ 7, 8, 9 }};
+	var71_subII_ex3(n, a);
+}
+//
+
+//
+void var91_subII_ex3(int A[15][15]) {
+	for (int j = 1; j <= 10; j++) {
+		A[j][3] = 100;
+	}
+
+	for (int i = 1; i <= 10; i++) {
+		for (int j = 1; j <= 8; j++) {
+			cout << A[i][j] << " ";
+		}
+		cout << endl;
+	}
+}
+
+void solutie_var91_subII_ex3() {
+	int A[15][15] = { 0 };
+	var91_subII_ex3(A);
+}
+//
